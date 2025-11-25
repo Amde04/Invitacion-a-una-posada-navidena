@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Amde Santiago Ortiz Medrano</title>
+  <link rel="stylesheet" href="CSS/Archivo.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" id="btn-inicio" href="#" data-texto="inicio">Página de inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" id="btn-proyectos" href="#" data-texto="proyectos">Proyectos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" id="btn-habilidades" href="#" data-texto="habilidades">Habilidades</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" data-texto="contacto">
+              Contacto
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" data-texto="telefono">📞 Número: +52 449 366-56-75</a></li>
+              <li><a class="dropdown-item" data-texto="correo">📧 Correo: amdesantiago2004@hotmail.com</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" target="_blank" data-texto="instagram">📸 Instagram: amde_santiago</a></li>
+              <li><a class="dropdown-item" target="_blank" data-texto="tiktok">🎵 TikTok: @amde_santiago04</a></li>
+              <li><a class="dropdown-item" href="https://github.com/Amde04" target="_blank" data-texto="github">▶️ GitHub: Amde04</a></li>
+            </ul>
+          </li>
+        </ul>
+        <button id="btn-traducir" class="btn btn-primary">Translate to English</button>
+      </div>
+    </div>
+  </nav>
+
+  <div id="inicio" class="contenido">
+    <img class="fotoperfil" src="Imagenes/Fotodeperfil.jpg" alt="Foto de perfil">
+    <h2 class="titulo" data-texto="inicio-titulo">¡Hola! Soy Amde Santiago Ortiz Medrano</h2>
+    <p data-texto="inicio-parrafo">
+      Soy estudiante de inteligencia artificial en la Universidad Panamericana con experiencia en lenguajes de programación como C++ y Python. 
+      He estado trabajando en proyectos personales como: un sitio web para mi trabajo actual (administración de salón de eventos), una aplicación para listas de tareas y una calculadora básica. 
+      Soy disciplinado en mi trabajo, puntual, organizado, responsable y con curiosidad por aprender más. De hecho, estoy abierto a nuevas oportunidades 
+      para trabajar con profesionales en el campo de la tecnología a través de la programación, ampliar mis conocimientos como programador, colaborar eficazmente en equipo y aportar soluciones innovadoras a los problemas.
+    </p>
+    <br>
+    <img src="Imagenes/LogoUp.png" alt="LogoUp">
+  </div>
+
+  <div id="proyectos" class="contenido">
+    <h2 class="titulo" data-texto="proyectos-titulo">💻 Mis proyectos</h2>
+    <p>
+      <h5 data-texto="proyecto1">- Calculadora basica con Tkinter:</h5><br>
+        Proyecto básico que realicé durante mi segundo semestre como estudiante de ingeniería en Inteligencia Artificial: 
+        una calculadora básica. La creé con el lenguaje de programación Python y una interfaz gráfica llamada Tkinter. La interfaz es básica, pero me gusta porque es muy fácil de usar. 
+        Aprendí a crear valores mínimos y eventos para realizar diferentes operaciones como suma, resta, división y multiplicación. Puse a prueba mis habilidades lógicas y mejoré en ese campo. <br>
+      <br>
+      <h5 data-texto="proyecto2">- Optimización de la asignación de tareas de la máquina:</h5><br>
+        Desarrollé un proyecto en Python para optimizar la asignación de maquinaria de construcción a tareas específicas, minimizando al mismo tiempo los costos operativos. 
+        El proyecto modela máquinas, tareas y horarios disponibles mediante gráficos y emparejamiento bipartito con NetworkX, y luego aplica programación lineal (PuLP) para determinar la asignación óptima. <br>
+      <br>
+      <h5 data-texto="proyecto3">- Página web personal usando HTML, CSS y Bootstrap: </h5><br>
+        Creé mi primer portafolio utilizando HTML, CSS y Bootstrap como herramientas principales. 
+        Este proyecto lo desarrollé para mi clase de Desarrollo Web, como examen del Parcial 2, en el cual debíamos crear una invitación. 
+        En mi caso, diseñé una invitación para una posada navideña. Finalmente, incorporé JavaScript para añadir un efecto de confeti que se activa al presionar el botón “Asistiré”, haciendo la experiencia más interactiva y divertida. <br>
+    </p>
+    <h2 class="titulo" data-texto="github-titulo">Puedes checar los proyectos en mi perfil de GitHub</h2>
+  </div>
+
+  <div id="habilidades" class="contenido">
+    <h2 class="titulo" data-texto="habilidades-titulo">⚙️ Mis habilidades</h2>
+    <p data-texto="habilidades-lista">
+      - Programación en C++, Python<br>
+      - Manejo de bases de datos MySQL<br>
+      - Diseño web con HTML, CSS y Bootstrap <br>
+      - Ingles (Avanzado) <br>
+      - Comunicación
+    </p>
+    <img src="Imagenes/Python.jpg" alt="Python" width="100" height="100">
+    <img src="Imagenes/c++.jpg" alt="c++" width="100" height="100">
+    <img src="Imagenes/SQL.jpg" alt="SQL" width="200" height="100">
+    <img src="Imagenes/HTMLCSS.jpg" alt="HTMLCSS" width="200" height="100">
+  </div>
+
+  <script>
+    const btnInicio = document.getElementById("btn-inicio");
+    const btnProyectos = document.getElementById("btn-proyectos");
+    const btnHabilidades = document.getElementById("btn-habilidades");
+    const seccionInicio = document.getElementById("inicio");
+    const seccionProyectos = document.getElementById("proyectos");
+    const seccionHabilidades = document.getElementById("habilidades");
+
+    function ocultarTodo() {
+      seccionInicio.style.display = "none";
+      seccionProyectos.style.display = "none";
+      seccionHabilidades.style.display = "none";
+    }
+
+    btnInicio.addEventListener("click", (e) => {
+      e.preventDefault();
+      ocultarTodo();
+      seccionInicio.style.display = "block";
+      seccionInicio.scrollIntoView({ behavior: "smooth" });
+    });
+
+    btnProyectos.addEventListener("click", (e) => {
+      e.preventDefault();
+      ocultarTodo();
+      seccionProyectos.style.display = "block";
+      seccionProyectos.scrollIntoView({ behavior: "smooth" });
+    });
+
+    btnHabilidades.addEventListener("click", (e) => {
+      e.preventDefault();
+      ocultarTodo();
+      seccionHabilidades.style.display = "block";
+      seccionHabilidades.scrollIntoView({ behavior: "smooth" });
+    });
+
+    window.onload = () => {
+      ocultarTodo();
+      seccionInicio.style.display = "block";
+    };
+
+    const traducciones = {
+      "inicio": "Home Page",
+      "proyectos": "Projects",
+      "habilidades": "Skills",
+      "contacto": "Contact",
+      "telefono": "📞 Phone: +52 449 366-56-75",
+      "correo": "📧 Email: amdesantiago2004@hotmail.com",
+      "instagram": "📸 Instagram: amde_santiago",
+      "tiktok": "🎵 TikTok: @amde_santiago04",
+      "github": "▶️ GitHub: Amde04",
+      "inicio-titulo": "Hello! I am Amde Santiago Ortiz Medrano",
+      "inicio-parrafo": "I am an Artificial Intelligence student at Universidad Panamericana with experience in programming languages such as C++ and Python. I have worked on personal projects such as: a website for my current job (event hall management), a task list app, and a basic calculator. I am disciplined, punctual, organized, responsible, and curious to learn more. I am open to new opportunities to work with professionals in the technology field through programming, expand my knowledge as a programmer, collaborate effectively in a team, and provide innovative solutions to problems.",
+      "proyectos-titulo": "💻 My projects",
+      "proyecto1": "- Basic calculator with Tkinter:",
+      "proyecto2": "- Optimization of machine task assignment:",
+      "proyecto3": "- Personal website using HTML, CSS, and Bootstrap:",
+      "github-titulo": "You can check the projects on my GitHub profile",
+      "habilidades-titulo": "⚙️ My Skills",
+      "habilidades-lista": "- Programming in C++, Python<br>- MySQL Database Management<br>- Web Design with HTML, CSS, and Bootstrap<br>- English (Advanced)<br>- Communication"
+    };
+
+    let enIngles = false;
+    const btnTraducir = document.getElementById("btn-traducir");
+
+    btnTraducir.addEventListener("click", () => {
+      document.querySelectorAll("[data-texto]").forEach(el => {
+        const key = el.getAttribute("data-texto");
+        if (!enIngles) {
+          if(traducciones[key]) el.innerHTML = traducciones[key];
+        } else {
+          window.location.reload();
+        }
+      });
+      enIngles = !enIngles;
+      btnTraducir.textContent = enIngles ? "Volver al Español" : "Translate to English";
+    });
+  </script>
+</body>
+</html>

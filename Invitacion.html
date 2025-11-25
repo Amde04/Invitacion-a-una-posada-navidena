@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Posada Navideña</title>
+    <link rel="stylesheet" href="CSS/Archivo.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <div id="confetti-container" class="confetti-container"></div>
+    <section id="body1">
+      <div class="cardText1">
+      <h1>Posada Navideña</h1>
+      <p>(La mejor posada que vas a ir en tu vida)</p>
+      </div>
+
+        <figure class="figure">
+          <div class="cardText3">
+            <h3>Información general:</h3>
+            <p>Fecha: 34 de octubre de 2546</p>
+            <p>Hora: 8:00 pm</p>
+            <p>Lugar: Av. Don Ignacio Tercero 3/5 12896</p>
+          </div>
+        </figure>
+      
+      <div class="cardText1">
+      <h1>Artistas Confirmados</h1>
+      </div>
+
+      <div id="carouselExample" class="carousel slide">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="Imagenes/LaloMora.png" class="d-block mx-auto" style="max-width:300px; max-height:200px; object-fit:cover;" alt="Lalo Mora">
+          </div>
+
+          <div class="carousel-item">
+              <img src="Imagenes/Cadetes.png" class="d-block mx-auto" style="max-width:300px; max-height:200px; object-fit:cover;" alt="Cadetes de Linares">
+          </div>
+
+          <div class="carousel-item">
+              <img src="Imagenes/JoanSebastian.png" class="d-block mx-auto" style="max-width:300px; max-height:200px; object-fit:cover;" alt="Joan Sebastian">
+          </div>
+
+          <div class="carousel-item">
+              <img src="Imagenes/GrupoFirme.png" class="d-block mx-auto" style="max-width:300px; max-height:200px; object-fit:cover;" alt="Joan Sebastian">
+          </div>
+
+          <div class="carousel-item">
+              <img src="Imagenes/GrupoFrontera.png" class="d-block mx-auto" style="max-width:300px; max-height:200px; object-fit:cover;" alt="Joan Sebastian">
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+
+
+    </section>
+
+    <section id="body2">
+        <div class="cardText3">
+        <h3>¿Qué habrá en este súper evento social?</h3>
+        </div>
+
+        <figure>
+            <div class="cardText3">
+                <p>
+                En este evento social verás cosas súper mágicas, como duendes sirviéndote una cuba súper fría con pastelillos decorados de Navidad.<br>
+                También habrá chocolate caliente con polvitos mágicos que conseguimos en Villas, en un lugar secreto.<br>
+                Habrá muy buena música, como Cadetes de Linares, Edward Blackberry (Lalo Mora) y mucho mas, y tal vez venga Belinda como invitada especial.<br>
+                ¡Te esperamos en esta maravillosa posada navideña!
+                </p>
+            </div>
+        </figure>
+    
+          <div class="cardText2">
+            <div id="texto">¡¡Confirma tu asistencia!!</div>
+            <p>Si no quieres perderte de este súper evento social, pica aquí abajo</p>
+            <button id="btnAsistire" class="btn btn-success">Asistiré</button>
+            <p id="mensajeConfirmacion" style="display:none; color: white; font-weight: bold; margin-top:10px;">
+                Gracias por confirmar :)
+            </p>
+            <button id="btnRechazare" class="btn btn-danger">No Asistiré</button>
+            <p id="mensajeRechazare" style="display:none; color: white; font-weight: bold; margin-top:10px;">
+                Que lastima :(
+            </p>
+          </div>
+
+        <script>
+            const boton = document.getElementById('btnAsistire');
+            const mensaje = document.getElementById('mensajeConfirmacion');
+            const boton2 = document.getElementById('btnRechazare');
+            const mensaje2 = document.getElementById('mensajeRechazare');
+            const confettiContainer = document.getElementById('confetti-container');
+
+            boton.addEventListener('click', () => {
+                mensaje.style.display = 'block';
+                boton.disabled = true;      
+                boton2.disabled = true;  
+                
+                for (let i = 0; i < 50; i++) {
+                    const confetti = document.createElement('div');
+                    confetti.classList.add('confetti');
+                    
+                    const colors = ['red', 'green', 'blue', 'yellow', 'rgb(248, 0, 178)', 'skyblue', 'orange', 'purple', 'pink', 'lime'];
+                    const randomColor = colors[Math.floor(Math.random() * colors.length)];
+                    confetti.style.backgroundColor = randomColor;
+                    
+                    confetti.style.left = Math.random() * 100 + 'vw';
+                    confetti.style.animation = `fall ${Math.random() * 5 + 5}s linear infinite`;
+                    confetti.style.animationDelay = Math.random() * 5 + 's';
+                    
+                    confettiContainer.appendChild(confetti);
+                    
+                    setTimeout(() => {
+                        confetti.remove();
+                    }, 10000);
+                }
+            });
+
+            boton2.addEventListener('click', () => {
+              mensaje2.style.display = 'block';
+              boton.disabled = true;      
+              boton2.disabled = true;  
+            });
+        </script>
+
+      <footer>
+        <div class="cardText4">
+            <h5>Autor: Amde Santiago Ortiz Medrano</h5>
+            <h5>Checa mi portafolio:</h5>
+            <li><a href="Portafolio.html"><h5>Aquí</h5></a></li>
+        </div>
+      </footer>
+    
+    </section>
+
+    <audio id="musica" loop style="display:none;">
+        <source src="Imagenes/Audio.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const audio = document.getElementById('musica');
+        document.addEventListener('click', () => {
+            audio.play().catch(err => console.log("Error al reproducir:", err));
+        }, { once: true });
+    </script>
+
+
+</body>
+</html>
